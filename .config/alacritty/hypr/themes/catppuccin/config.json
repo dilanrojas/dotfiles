@@ -1,0 +1,11 @@
+{
+  "label": "Catppuccin",
+  "wallpaper": "04-catppuccin.jpg",
+  "neovim_scheme": "catppuccin-mocha",
+  "system_theme": "dark",
+  "icons": "Yaru-purple-dark",
+  "palette": {
+    "active": "#89B4FA",
+    "inactive": "#464656"
+  }
+}

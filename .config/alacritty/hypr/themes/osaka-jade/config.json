@@ -1,0 +1,11 @@
+{
+  "label": "Osaka Jade",
+  "wallpaper": "03-osaka-jade.jpg",
+  "neovim_scheme": "bamboo",
+  "system_theme": "dark",
+  "icons": "Yaru-sage-dark",
+  "palette": {
+    "active": "#549e6a",
+    "inactive": "#394a44"
+  }
+}

@@ -13,7 +13,7 @@ alias n nvim
 alias cputemp "sensors | grep Core"
 alias rich "rich --pager --theme one-dark --padding 3,10,3,10"
 
-alias update "~/.config/hypr/scripts/update_system.sh"
+alias update "sudo pacman -Syu && yay -Syu"
 alias i "sudo pacman -S --noconfirm"
 alias s "pacman -Ss"
 alias r "sudo pacman -Rns"
@@ -41,14 +41,3 @@ alias umount "udisksctl unmount -b"
 
 # Prompt
 starship init fish | source
-
-# pnpm
-set -gx PNPM_HOME "/home/jwd/.local/share/pnpm"
-if not string match -q -- $PNPM_HOME $PATH
-    set -gx PATH "$PNPM_HOME" $PATH
-end
-# pnpm end
-
-set -gx PATH $HOME/.local/bin $PATH
-
-set -gx ANDROID_HOME $HOME/Android/Sdk/

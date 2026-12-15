@@ -22,7 +22,7 @@ if [ -z "${1:-}" ]; then
       -theme-str '
         window { width: 1280px; }
         listview { columns: 4; lines: 1; }
-        element { orientation: vertical; padding: 0px; spacing: 0px; }
+        element { orientation: vertical; padding: 8px; spacing: 0px; }
         element-icon { size: 28ch; }
         element-text { enabled: true; horizontal-align: 0.5; padding: 0px 0px 15px 0px; }
       ' |

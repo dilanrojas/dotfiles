@@ -4,40 +4,41 @@
   // "layer": "top",
   // "position": "bottom",
   // "width": 700,
-  "fixed-center": false,
+  "fixed-center": true,
   "height": 32,
   "spacing": 0,
   "modules-left": [
-    "hyprland/workspaces",
-    "hyprland/window"
+    "hyprland/workspaces"
+    // "hyprland/window"
+  ],
+  "modules-center": [
+    "clock",
   ],
   "modules-right": [
     "group/tray",
     "custom/separator",
     "group/extra",
     "custom/separator",
-    "group/system",
-    "custom/separator",
-    "clock",
-    "custom/dnd"
+    "group/system"
   ],
   "hyprland/workspaces": {
     "format": "{icon}",
     "format-icons": {
-      "1": "DEV",
-      "2": "WWW",
-      "3": "IMG",
-      "4": "DOC",
-      "5": "MDA",
-      "6": "FLS",
-      "7": "TER",
-      "8": "SYS",
-      "9": "GFX",
-      "10": "KVM"
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9",
+      "10": "10",
+      "active": "󰝤"
     },
     "persistent-workspaces": {
-      "*": 10,
-      "HDMI-A-1": 0
+      "*": 5,
+      "HDMI-A-1": 5
     }
   },
   "hyprland/window": {
@@ -62,7 +63,7 @@
     "spacing": 16
   },
   "clock": {
-    "format": "{:%b %d %I:%M %p}",
+    "format": "{:%a %d  %I:%M %p}",
     "on-click": "gnome-calendar",
     "tooltip": false
   },

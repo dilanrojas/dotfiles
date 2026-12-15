@@ -1,0 +1,11 @@
+{
+  "label": "Everforest",
+  "wallpaper": "02-everforest.jpg",
+  "neovim_scheme": "everforest",
+  "system_theme": "dark",
+  "icons": "Yaru-sage-dark",
+  "palette": {
+    "active": "#a7c080",
+    "inactive": "#4f565b"
+  }
+}

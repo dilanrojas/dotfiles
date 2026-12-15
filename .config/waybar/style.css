@@ -25,9 +25,9 @@ window#waybar>box {
   margin: 0px;
   margin-bottom: 0;
 
-  padding: 0px 11px;
+  padding: 0px 5px;
   border: none;
-  border-radius: 6px;
+  border-radius: 0px;
   background: @bg;
 }
 
@@ -63,8 +63,8 @@ window#waybar>box {
 #custom-power {
   margin: 0px 0px;
   padding: 0px 7px;
-  font-size: 16.5px;
-  font-family: 'CaskaydiaCove Nerd Font Propo', sans-serif;
+  font-size: 17px;
+  font-family: 'JetBrainsMono Nerd Font Propo', sans-serif;
   font-weight: 500;
   border-radius: 0px;
   border: none;
@@ -146,21 +146,16 @@ window#waybar>box {
 }
 
 #workspaces button {
-  padding: 0px 7px;
-  margin: 3px;
-  min-width: 0px;
+  padding: 0px 0px;
+  min-width: 28px;
   border: none;
   color: inherit;
   box-shadow: none;
   opacity: 1;
-  background: transparent;
   transition: none;
-  border-radius: 5px;
+  border-radius: 0px;
 }
 
-#workspaces button:first-child {
-  margin-left: 0;
-}
 
 #workspaces button.urgent {
   color: @red;
@@ -172,8 +167,7 @@ window#waybar>box {
 
 #workspaces button.active {
   opacity: 1;
-  color: @bg;
-  background: @accent;
+  color: @fg;
 }
 
 #workspaces button:hover:not(.active) {

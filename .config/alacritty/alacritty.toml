@@ -8,7 +8,7 @@ decorations = "Full"
 #title = "Alacritty@ArchLinux"
 startup_mode = "Maximized"
 decorations_theme_variant = "Dark"
-opacity = 1.0
+opacity = 0.9
 blur = true
 
 [window.padding]
@@ -31,23 +31,23 @@ multiplier = 3
 draw_bold_text_with_bright_colors = true
 
 [font]
-size = 14.5
+size = 15
 offset = { x = 0, y = 0 }
 
 [font.normal]
-family = "CaskaydiaCove Nerd Font"
+family = "JetBrainsMono Nerd Font"
 style = "Regular"
 
 [font.bold]
-family = "CaskaydiaCove Nerd Font"
+family = "JetBrainsMono Nerd Font"
 style = "Bold"
 
 [font.italic]
-family = "CaskaydiaCove Nerd Font"
+family = "JetBrainsMono Nerd Font"
 style = "Italic"
 
 [font.bold_italic]
-family = "CaskaydiaCove Nerd Font"
+family = "JetBrainsMono Nerd Font"
 style = "Bold"
 
 [selection]

@@ -1,0 +1,11 @@
+{
+  "label": "Onedark",
+  "wallpaper": "03-onedark.jpg",
+  "neovim_scheme": "onedark",
+  "system_theme": "dark",
+  "icons": "Yaru-blue-dark",
+  "palette": {
+    "active": "#61afef",
+    "inactive": "#50545c"
+  }
+}

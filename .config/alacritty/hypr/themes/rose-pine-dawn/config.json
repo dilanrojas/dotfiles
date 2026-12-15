@@ -1,0 +1,11 @@
+{
+  "label": "Rose Pine Dawn",
+  "wallpaper": "arch.jpg",
+  "neovim_scheme": "rose-pine-dawn",
+  "system_theme": "light",
+  "icons": "Yaru-magenta",
+  "palette": {
+    "active": "#575279",
+    "inactive": "#dcd7d1"
+  }
+}

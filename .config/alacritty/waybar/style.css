@@ -1,0 +1,197 @@
+@import url('./theme.css');
+
+* {
+  font-size: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+}
+
+button {
+  border-radius: 0;
+  box-shadow: none;
+  background-color: transparent;
+  border: 0;
+}
+
+window#waybar {
+  background-color: transparent;
+  transition-property: background-color;
+  transition-duration: .5s;
+  margin: 0px;
+  padding: 0px;
+}
+
+window#waybar>box {
+  margin: 0px;
+  margin-bottom: 0;
+
+  padding: 0px 5px;
+  border: none;
+  border-radius: 0px;
+  background: @bg;
+}
+
+/* Modules styling */
+#custom-menu-trigger,
+#custom-separator,
+#custom-bluetooth,
+#custom-menu,
+#workspaces,
+#language,
+#idle_inhibitor,
+#custom-updates,
+#window,
+#pulseaudio,
+#tray,
+#idle_inhibitor,
+#scratchpad,
+#network,
+#power-profiles-daemon,
+#battery,
+#clock,
+#custom-dnd,
+#custom-spotify,
+#custom-spotify-prev,
+#custom-spotify-toggle,
+#custom-spotify-next,
+#custom-nightlight,
+#custom-power,
+#cpu,
+#memory,
+#temperature,
+#custom-screenrecord.recording,
+#custom-power {
+  margin: 0px 0px;
+  padding: 0px 7px;
+  font-size: 17px;
+  font-family: 'JetBrainsMono Nerd Font Propo', sans-serif;
+  font-weight: 500;
+  border-radius: 0px;
+  border: none;
+  opacity: 1;
+  color: @fg;
+}
+
+#custom-separator {
+  opacity: 1;
+  font-size: .7rem;
+  margin: 0px;
+  padding: 0px 2px;
+  color: @fg;
+  opacity: 0.25;
+}
+
+
+#tray {
+  font-family: 'Adwaita Sans';
+}
+
+#custom-screenrecord.recording {
+  opacity: .6;
+}
+
+#custom-updates {
+  padding-right: 0;
+  margin-right: 0;
+}
+
+#custom-spotify.paused {
+  opacity: .5;
+  color: @accent;
+}
+
+#custom-spotify {
+  padding-right: 4px;
+}
+
+#custom-spotify-prev,
+#custom-spotify-toggle,
+#custom-spotify-next {
+  padding: 0px 6px;
+  font-size: 21px;
+  opacity: .9;
+}
+
+#custom-spotify-prev:hover,
+#custom-spotify-toggle:hover,
+#custom-spotify-next:hover {
+  opacity: 1;
+  color: @accent;
+}
+
+#custom-spotify-next {
+  margin-right: 4px;
+}
+
+/* Nothing playing (or Spotify closed): collapse the widgets entirely */
+#custom-spotify.idle,
+#custom-spotify-prev.idle,
+#custom-spotify-toggle.idle,
+#custom-spotify-next.idle {
+  padding: 0px;
+  margin: 0px;
+  font-size: 0px;
+}
+
+#window {
+  margin-left: 4px;
+  margin-right: 20px;
+  color: @fg;
+}
+
+/* Workspaces styling */
+#workspaces {
+  padding: 0;
+  margin: 0;
+}
+
+#workspaces button {
+  padding: 0px 0px;
+  min-width: 28px;
+  border: none;
+  color: inherit;
+  box-shadow: none;
+  opacity: 1;
+  transition: none;
+  border-radius: 0px;
+}
+
+
+#workspaces button.urgent {
+  color: @red;
+}
+
+#workspaces button.empty {
+  opacity: .5;
+}
+
+#workspaces button.active {
+  opacity: 1;
+  color: @fg;
+}
+
+#workspaces button:hover:not(.active) {
+  opacity: 1
+}
+
+tooltip {
+  border-radius: 0px;
+  border: 2px solid @fg;
+  font-family: inherit;
+  background: @bg;
+  padding: 2px;
+}
+
+#battery.charging,
+#battery.plugged {
+  color: @green;
+}
+
+#battery.plugged:not(.charing),
+#battery.warning:not(.charging) {
+  color: @yellow;
+}
+
+#battery.critical:not(.charging) {
+  color: @red;
+}

@@ -2,10 +2,10 @@
 @import "active_theme.rasi"
 
 * {
-	  font: "BlexMono Nerd Font Text 12";
-    prompt-font: "BlexMono Nerd Font Bold 12";
-    rounding: 6px;
-    rounding-inner: 4px;
+	  font: "JetBrainsMono Nerd Font 13";
+    prompt-font: "JetBrainsMono Nerd Font 13";
+    rounding: 0px;
+    rounding-inner: 0px;
 }
 
 configuration {

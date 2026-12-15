@@ -11,8 +11,8 @@ hl.config({
 		border_size = 2,
 
 		col = {
-			active_border = { colors = { "rgba(E2B86Bff)" } },
-			inactive_border = "rgba(444341ff)",
+			active_border = { colors = { "rgba(2aa198ff)" } },
+			inactive_border = "rgba(283c42ff)",
 		},
 
 		resize_on_border = false,
@@ -23,13 +23,13 @@ hl.config({
 	},
 
 	decoration = {
-		rounding = 6,
+		rounding = 0,
 		rounding_power = 2,
 
 		active_opacity = 1.0,
 		inactive_opacity = 1.0,
 
-		dim_inactive = false,
+		dim_inactive = true,
 		dim_strength = 0.02,
 
 		shadow = {
@@ -44,7 +44,7 @@ hl.config({
 		},
 
 		blur = {
-			enabled = false,
+			enabled = true,
 			size = 7,
 			passes = 3,
 			vibrancy = 0.0,

@@ -1,0 +1,11 @@
+{
+  "label": "Sonokai",
+  "wallpaper": "01-sonokai.jpg",
+  "neovim_scheme": "sonokai",
+  "system_theme": "dark",
+  "icons": "Yaru-magenta-dark",
+  "palette": {
+    "active": "#b39df3",
+    "inactive": "#54565c"
+  }
+}

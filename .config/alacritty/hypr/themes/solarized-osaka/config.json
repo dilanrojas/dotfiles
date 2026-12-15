@@ -1,0 +1,11 @@
+{
+  "label": "Solarized Osaka",
+  "wallpaper": "08-solarized-osaka.jpg",
+  "neovim_scheme": "solarized-osaka",
+  "system_theme": "dark",
+  "icons": "Yaru-prussiangreen-dark",
+  "palette": {
+    "active": "#2aa198",
+    "inactive": "#283c42"
+  }
+}

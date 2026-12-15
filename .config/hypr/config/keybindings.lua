@@ -5,7 +5,7 @@
 -- Programs
 local terminal = "alacritty"
 local fileManager = "nautilus -w"
-local browser = "brave"
+local browser = "brave-origin"
 local menu = "rofi -show drun"
 local term_float = "alacritty --class float -e"
 local opencode = terminal .. " -e opencode"

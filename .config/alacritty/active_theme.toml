@@ -1,29 +1,29 @@
-# Colors (Emberbox)
+# Colors (Solarized Osaka)
+# Source https://github.com/craftzdog/solarized-osaka.nvim
 
+# Default colors
 [colors.primary]
-background = '#1c1b19'
-foreground = '#E8D9C3'
+background = '#00141a'
+foreground = '#9eacad'
 
+# Normal colors
 [colors.normal]
-black   = '#1A1816'
-red     = '#E0675E'
-green   = '#9EB67C'
-yellow  = '#E2B86B'
-blue    = '#7A9DBB'
-magenta = '#B18AC7'
-cyan    = '#7FB4A8'
-white   = '#D5C5B1'
+black   = '#073642'
+red     = '#dc322f'
+green   = '#859900'
+yellow  = '#b58900'
+blue    = '#268bd2'
+magenta = '#d33682'
+cyan    = '#2aa198'
+white   = '#eee8d5'
 
+# Bright colors
 [colors.bright]
-black   = '#5C544C'
-red     = '#F07A6D'
-green   = '#B5CC8D'
-yellow  = '#F0C978'
-blue    = '#93B4D1'
-magenta = '#C9A5DD'
-cyan    = '#96CCC0'
-white   = '#F2E7D6'
-
-[colors.selection]
-text = '#1A1816'
-background = '#E2B86B'
+black   = '#4c4c4c'
+red     = '#cb4b16'
+green   = '#586e75'
+yellow  = '#657b83'
+blue    = '#839496'
+magenta = '#6c71c4'
+cyan    = '#93a1a1'
+white   = '#fdf6e3'

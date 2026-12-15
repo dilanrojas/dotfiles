@@ -33,9 +33,9 @@
 
     separator_height = 5
     frame_width = 2
-    background = "#1c1b19ff"
-    foreground = "#E8D9C3"
-    frame_color = "#E8D9C3"
+    background = "#00141ae6"
+    foreground = "#9eacad"
+    frame_color = "#9eacad"
 
     separator_color = frame
     sort = yes
@@ -79,7 +79,7 @@
     always_run_script = true
     title = Dunst
     class = Dunst
-    corner_radius = 6
+    corner_radius = 0
     corners = all
     ignore_dbusclose = false
 

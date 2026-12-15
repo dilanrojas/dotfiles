@@ -1,11 +1,11 @@
-@define-color fg #E8D9C3;
-@define-color bg alpha(#1c1b19, 1.0);
-@define-color accent #E2B86B;
+@define-color fg #9eacad;
+@define-color bg alpha(#00141a, 0.9);
+@define-color accent #2aa198;
 
-@define-color black #1A1816;
-@define-color blue #7A9DBB;
-@define-color cyan #7FB4A8;
-@define-color green #9EB67C;
-@define-color magenta #B18AC7;
-@define-color red #E0675E;
-@define-color yellow #E2B86B;
+@define-color black #073642;
+@define-color blue #268bd2;
+@define-color cyan #2aa198;
+@define-color green #859900;
+@define-color magenta #d33682;
+@define-color red #dc322f;
+@define-color yellow #b58900;
