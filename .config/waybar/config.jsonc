@@ -1,18 +1,17 @@
 // -*- mode: jsonc -*-
 {
-  "reload_style_on_change": true,
   // "layer": "top",
+  "reload_style_on_change": true,
   // "position": "bottom",
-  // "width": 700,
-  "fixed-center": true,
   "height": 32,
+  // "width": 1280,
   "spacing": 0,
   "modules-left": [
-    "hyprland/workspaces"
-    // "hyprland/window"
+    "sway/workspaces"
+    // "sway/window"
   ],
   "modules-center": [
-    "clock",
+    "clock"
   ],
   "modules-right": [
     "group/tray",
@@ -21,7 +20,11 @@
     "custom/separator",
     "group/system"
   ],
-  "hyprland/workspaces": {
+  // Modules configuration
+  "sway/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": true,
+    "warp-on-scroll": false,
     "format": "{icon}",
     "format-icons": {
       "1": "1",
@@ -34,29 +37,56 @@
       "8": "8",
       "9": "9",
       "10": "10",
-      "active": "󰝤"
+      "focused": ""
+      //"urgent": ""
     },
     "persistent-workspaces": {
-      "*": 5,
-      "HDMI-A-1": 5
+      "1": [
+        "eDP-1"
+      ],
+      "2": [
+        "eDP-1"
+      ],
+      "3": [
+        "eDP-1"
+      ],
+      "4": [
+        "eDP-1"
+      ],
+      "5": [
+        "eDP-1"
+      ],
+      "6": [
+        "HDMI-A-1"
+      ],
+      "7": [
+        "HDMI-A-1"
+      ],
+      "8": [
+        "HDMI-A-1"
+      ],
+      "9": [
+        "HDMI-A-1"
+      ],
+      "10": [
+        "HDMI-A-1"
+      ]
     }
   },
-  "hyprland/window": {
-    "format": "{}"
-  },
-  "hyprland/language": {
-    "format": "{}",
-    "format-en": "US",
-    "format-es": "LA",
-    "on-click": "hyprctl switchxkblayout all next"
-  },
-  "idle_inhibitor": {
-    "format": "{icon}",
+  "sway/scratchpad": {
+    "format": "{icon} {count}",
+    "show-empty": false,
+    "format-icons": [
+      "",
+      "󱂬"
+    ],
     "tooltip": true,
-    "format-icons": {
-      "activated": "󰅶",
-      "deactivated": "󰾪"
-    }
+    "tooltip-format": "{app}: {title}"
+  },
+  "sway/language": {
+    "format": "{}",
+    "tooltip": false,
+    "on-click": "swaymsg input type:keyboard xkb_switch_layout next"
   },
   "tray": {
     "icon-size": 18,
@@ -89,9 +119,9 @@
     "interval": 3,
     "tooltip": true,
     "tooltip-format": "{capacity}%",
-    "on-click": "bash ~/.config/hypr/scripts/power_profile.sh",
-    "on-scroll-up": "bash ~/.config/hypr/scripts/osd.sh brightness increase",
-    "on-scroll-down": "bash ~/.config/hypr/scripts/osd.sh brightness decrease",
+    "on-click": "bash ~/.config/sway/scripts/power_profile.sh",
+    "on-scroll-up": "bash ~/.config/sway/scripts/osd.sh brightness increase",
+    "on-scroll-down": "bash ~/.config/sway/scripts/osd.sh brightness decrease",
     "scroll-step": 5
   },
   "power-profiles-daemon": {
@@ -108,7 +138,7 @@
     "format": " {}",
     "return-type": "json",
     "tooltip": true,
-    "on-click": "~/.config/hypr/scripts/update_system.sh",
+    "on-click": "~/.config/sway/scripts/update_system.sh",
     "exec-if": "which waybar-module-pacman-updates",
     "exec": "waybar-module-pacman-updates --interval-seconds 5 --network-interval-seconds 300"
   },
@@ -147,8 +177,8 @@
     "on-click-right": "alacritty --class float -e pulsemixer",
     "tooltip": true,
     "tooltip-format": "{volume}%",
-    "on-scroll-up": "bash ~/.config/hypr/scripts/osd.sh volume increase",
-    "on-scroll-down": "bash ~/.config/hypr/scripts/osd.sh volume decrease",
+    "on-scroll-up": "bash ~/.config/sway/scripts/osd.sh volume increase",
+    "on-scroll-down": "bash ~/.config/sway/scripts/osd.sh volume decrease",
     "scroll-step": 5
   },
   "custom/dnd": {
@@ -156,8 +186,8 @@
     "return-type": "json",
     "interval": 30,
     "signal": 8,
-    "on-click-right": "~/.config/hypr/scripts/notification_history.sh",
-    "on-click": "~/.config/hypr/scripts/dnd.sh",
+    "on-click-right": "~/.config/sway/scripts/notification_history.sh",
+    "on-click": "~/.config/sway/scripts/dnd.sh",
     "format": "{icon}",
     "format-icons": {
       "dnd-on": "󰂛",
@@ -169,7 +199,7 @@
     "return-type": "json",
     "interval": 60,
     "signal": 10,
-    "on-click": "~/.config/hypr/scripts/night_light.sh",
+    "on-click": "~/.config/sway/scripts/night_light.sh",
     "format": "{icon}",
     "format-icons": {
       "night-on": "",
@@ -185,7 +215,7 @@
     "return-type": "json",
     "interval": 1,
     "signal": 9,
-    "on-click": "~/.config/hypr/scripts/screenrecord.sh stop"
+    "on-click": "~/.config/sway/scripts/screenrecord.sh stop"
   },
   "custom/spotify": {
     "exec": "~/.config/waybar/scripts/spotify-status.sh",
@@ -222,18 +252,16 @@
     "orientation": "horizontal",
     "modules": [
       "custom/screenrecord",
-      "group/spotify",
-      "tray",
-      "custom/updates"
+      "tray"
     ]
   },
   "group/extra": {
     "orientation": "horizontal",
     "modules": [
+      "custom/updates",
       "power-profiles-daemon",
-      "custom/nightlight",
-      "idle_inhibitor",
-      "hyprland/language"
+      "custom/dnd",
+      "sway/language"
     ]
   },
   "group/system": {

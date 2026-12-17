@@ -8,16 +8,15 @@ decorations = "Full"
 #title = "Alacritty@ArchLinux"
 startup_mode = "Maximized"
 decorations_theme_variant = "Dark"
-opacity = 0.9
-blur = true
+opacity = 1.0
 
 [window.padding]
 x = 15
 y = 15
 
 [window.dimensions]
-columns = 100
-lines = 32
+columns = 80
+lines = 25
 
 [window.class]
 instance = "Alacritty"

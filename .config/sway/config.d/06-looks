@@ -1,0 +1,40 @@
+# -------------
+# --- LOOKS ---
+# -------------
+
+# Wallpaper
+output * bg /home/jwd/.config/sway/themes/nord/wallpapers/05-nord.jpg fill
+
+# Borders
+default_border pixel 2
+default_floating_border pixel 2
+
+# Gaps
+gaps inner 8
+gaps outer 0
+smart_gaps off
+smart_borders off
+
+# Theme Colors
+set $color_bg_primary        #1d1d20
+set $color_bg_secondary      #222226
+set $color_bg_tertiary       #232326
+set $color_bg_muted          #353538
+
+set $color_fg_primary        #ffffff
+set $color_fg_secondary      #cccccc
+set $color_fg_muted          #aaaaaa
+
+set $color_accent            #8FB4D8
+set $color_inactive          #4c515b
+set $color_urgent            #3b2626
+
+set $active_border           $color_accent
+set $inactive_border         $color_inactive
+
+# class                 border                  background              text                    indicator                  child_border
+client.focused          $active_border          $active_border          $color_bg_primary       $active_border             $active_border
+client.focused_inactive $color_bg_secondary     $color_bg_secondary     $color_fg_muted         $color_bg_muted            $color_bg_secondary
+client.unfocused        $inactive_border        $color_bg_tertiary      $color_fg_muted         $inactive_border           $inactive_border
+client.urgent           $color_urgent           $color_bg_primary       $active_border          $color_urgent              $color_urgent
+

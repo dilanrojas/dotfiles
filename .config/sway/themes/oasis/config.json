@@ -1,0 +1,11 @@
+{
+  "label": "Oasis",
+  "wallpaper": "01-oasis.jpg",
+  "neovim_scheme": "oasis-moonlight",
+  "system_theme": "dark",
+  "icons": "Mint-Y-Blue",
+  "palette": {
+    "active": "#81C0FF",
+    "inactive": "#34363b"
+  }
+}

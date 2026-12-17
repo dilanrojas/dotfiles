@@ -1,0 +1,11 @@
+{
+  "label": "Gruvbox",
+  "wallpaper": "15-gruvbox.jpg.png",
+  "neovim_scheme": "gruvbox",
+  "system_theme": "dark",
+  "icons": "Mint-Y-Sand",
+  "palette": {
+    "active": "#d79921",
+    "inactive": "#505050"
+  }
+}

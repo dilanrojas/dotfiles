@@ -1,0 +1,24 @@
+# -----------------
+# --- AUTOSTART ---
+# -----------------
+
+exec waybar
+exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
+exec mpris-proxy
+exec swayosd-server
+exec dunst
+exec wl-paste --type text --watch cliphist store
+exec wl-paste --type image --watch cliphist store
+exec wlsunset -s 19:00 -S 07:30 -t 4800
+
+exec $scripts/power-monitor.sh
+
+exec systemctl --user start --ignore-dependencies xdg-desktop-portal
+exec systemctl --user import-environment DISPLAY WAYLAND_DISPLAY SWAYSOCK
+exec systemctl --user import-environment XCURSOR_SIZE QT_QPA_PLATFORMTHEME _JAVA_AWT_WM_NONREPARENTING EDITOR VISUAL GDK_BACKEND QT_QPA_PLATFORM MOZ_ENABLE_WAYLAND ELECTRON_OZONE_PLATFORM_HINT OZONE_PLATFORM
+exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway XCURSOR_SIZE QT_QPA_PLATFORMTHEME _JAVA_AWT_WM_NONREPARENTING EDITOR VISUAL GDK_BACKEND QT_QPA_PLATFORM MOZ_ENABLE_WAYLAND ELECTRON_OZONE_PLATFORM_HINT OZONE_PLATFORM XDG_SESSION_TYPE=wayland
+
+exec_always {
+    dbus-update-activation-environment --systemd EDITOR=$editor VISUAL=$editor
+    systemctl --user import-environment EDITOR VISUAL
+}

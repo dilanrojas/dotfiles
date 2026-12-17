@@ -1,0 +1,11 @@
+{
+  "label": "Retro 82",
+  "wallpaper": "01-retro-82.jpg",
+  "neovim_scheme": "retro-82",
+  "system_theme": "dark",
+  "icons": "Mint-Y-Sand",
+  "palette": {
+    "active": "#E97B3C",
+    "inactive": "#283f56"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "Solarized Light",
+  "wallpaper": "arch.jpg",
+  "neovim_scheme": "solarized-osaka-light",
+  "system_theme": "light",
+  "icons": "Mint-Y-Sand",
+  "palette": {
+    "active": "#586e74",
+    "inactive": "#dfd8c6"
+  }
+}

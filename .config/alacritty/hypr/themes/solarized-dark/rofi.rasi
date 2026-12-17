@@ -1,8 +1,0 @@
-* {
-    accent: #941d1d;
-    blue: #268bd2;
-    bg: #002b36;
-    bg-darker: #00212c;
-    fg: #839496;
-    error: #cb4b16;
-}

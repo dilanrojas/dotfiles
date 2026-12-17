@@ -1,0 +1,11 @@
+{
+  "label": "Kanagawa Wave",
+  "wallpaper": "02-kanagawa-wave.jpg",
+  "neovim_scheme": "kanagawa-wave",
+  "system_theme": "dark",
+  "icons": "Mint-Y-Sand",
+  "palette": {
+    "active": "#957fb8",
+    "inactive": "#474750"
+  }
+}

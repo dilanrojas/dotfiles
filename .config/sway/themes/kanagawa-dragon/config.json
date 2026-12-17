@@ -1,0 +1,12 @@
+{
+  "label": "Kanagawa Dragon",
+  "wallpaper": "07-kanagawa-dragon.jpg",
+  "neovim_scheme": "kanagawa-dragon",
+  "system_theme": "dark",
+  "icons": "Mint-Y-Sand",
+  "palette": {
+    "active": "#a292a3",
+    "inactive": "#3b3939"
+  },
+  "opacity": 0.78
+}

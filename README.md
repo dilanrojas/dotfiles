@@ -1,6 +1,6 @@
-# Hyprland Dotfiles
+# Sway Dotfiles
 
-A sleek, productive Hyprland environment with a focus on a full DE experience while being minimal.
+A sleek, productive Sway environment with a focus on a full DE experience while being minimal.
 
 ## Preview
 
@@ -14,7 +14,7 @@ A sleek, productive Hyprland environment with a focus on a full DE experience wh
 - [Themes](#themes)
 - [Core Components](#-core-components)
 - [List of Packages](#-list-of-packages)
-  - [Hyprland \& Desktop](#-hyprland--desktop)
+  - [Sway \& Desktop](#-sway--desktop)
   - [Audio \& Connectivity](#-audio--connectivity)
   - [Xorg, Graphics \& Gaming](#-xorg-graphics--gaming)
   - [Setup zram](#setup-zram)
@@ -54,7 +54,7 @@ The `SUPER` key (Windows key) is your primary modifier, referred to as `$mod` be
 | `SUPER` + `SHIFT` + `Q` | Open Power Menu |
 | `SUPER` + `SHIFT` + `R` | Reload Desktop |
 | `SUPER` + `SHIFT` + `T` | Change System Theme |
-| `SUPER` + `T` | Change Hyprland Theme |
+| `SUPER` + `T` | Change Sway Theme |
 | `SUPER` + `SHIFT` + `M` | Open System Menu |
 | `SUPER` + `S` | Crop/Window Screenshot |
 | `SUPER` + `SHIFT` + `S` / `PRINT` | Screenshot menu (Full Screen) |
@@ -103,11 +103,11 @@ The `SUPER` key (Windows key) is your primary modifier, referred to as `$mod` be
 
 ## Themes
 
-Press `SUPER` + `T` to open the Hyprland theme picker, or `SUPER` + `SHIFT` + `T` for the system theme picker.
+Press `SUPER` + `T` to open the Sway theme picker, or `SUPER` + `SHIFT` + `T` for the system theme picker.
 
 ### Architecture (folder-based)
 
-Each theme is a self-contained folder at `~/.config/hypr/themes/<key>/`:
+Each theme is a self-contained folder at `~/.config/sway/themes/<key>/`:
 
 | File | Purpose |
 | --- | --- |
@@ -121,7 +121,7 @@ Each theme is a self-contained folder at `~/.config/hypr/themes/<key>/`:
 | `dunstrc` | 3 lines: `background` / `foreground` / `frame_color` |
 | `nvim.lua` | Neovim colorscheme activation snippet |
 
-The global switch lives in `~/.config/hypr/themes/current_theme`
+The global switch lives in `~/.config/sway/themes/current_theme`
 (`THEME=`, `SYSTEM_THEME=`, `EFFECTS=on|off`). All Neovim plugin specs are
 pre-installed in `~/.config/nvim/lua/plugins/themes.lua`, and the active
 theme's `nvim.lua` is copied to `colorscheme.lua` for launch persistence.
@@ -143,7 +143,7 @@ and every app file from a palette you provide.
 
 | Component | Tool |
 | --- | --- |
-| Window Manager | [Hyprland](https://hypr.land/) |
+| Window Manager | [Sway](https://swaywm.org/) |
 | Bar | [Waybar](https://github.com/Alexays/Waybar) |
 | Shell | [Fish](https://fishshell.com/) with [Starship](https://starship.rs/) |
 | Terminal | [Alacritty](https://alacritty.org/) |
@@ -157,7 +157,7 @@ and every app file from a palette you provide.
 
 ## 📦 List of Packages
 
-### ❄️ Hyprland & Desktop
+### ❄️ Sway & Desktop
 
 **AUR Helper**
 
@@ -179,8 +179,8 @@ rate-mirrors --allow-root --protocol https arch | grep -v '#' | sudo tee /etc/pa
 **Core environment** — fonts, UI tools:
 
 ```bash
-sudo pacman -S hyprland hyprpaper hypridle hyprlock hyprsunset swayosd sddm hyprpicker qt6ct qt5ct waybar \
-  nwg-look nwg-displays adw-gtk-theme polkit-gnome xdg-desktop-portal-hyprland xdg-desktop-portal-gtk \
+sudo pacman -S sway sway-contrib swayidle swaybg swayosd sddm hyprpicker qt6ct qt5ct waybar \
+  nwg-look nwg-displays adw-gtk-theme polkit-gnome xdg-desktop-portal-wlr xdg-desktop-portal-gtk \
   alacritty fish starship lsd bat nautilus gnome-disk-utility loupe celluloid gnome-text-editor \
   gnome-calendar gnome-clocks gnome-calculator papers grim slurp cliphist neovim nano \
   brightnessctl pamixer ttf-jetbrains-mono-nerd ttf-cascadia-code-nerd ttf-iosevkaterm-nerd \
@@ -341,7 +341,7 @@ sudo systemctl enable --now power-profiles-daemon
 ```bash
 sudo systemctl enable sddm bluetooth cups fwupd
 
-systemctl --user enable --now pipewire pipewire-pulse wireplumber xdg-user-dirs hyprsunset hypridle
+systemctl --user enable --now pipewire pipewire-pulse wireplumber xdg-user-dirs
 
 sudo rfkill unblock bluetooth
 ```

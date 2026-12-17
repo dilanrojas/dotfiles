@@ -1,0 +1,31 @@
+# ----------------
+# -- VARIABLES ---
+# ----------------
+
+set $mod Mod4
+set $left h
+set $down j
+set $up k
+set $right l
+set $term alacritty
+set $term_float alacritty --class float -e
+set $menu rofi -show drun
+set $browser brave-origin
+set $files nautilus -w
+set $clipboard cliphist list | rofi -no-show-icons -p Clipboard -dmenu | cliphist decode | wl-copy
+set $editor nvim
+
+set $scripts ~/.config/sway/scripts
+set $osd $scripts/osd.sh
+set $screenshot $scripts/screenshot.sh
+set $colorpicker $scripts/hyprpicker.sh
+set $reload $scripts/reload.sh
+set $dnd $scripts/dnd.sh
+set $power_profile $scripts/power_profile.sh
+set $sway_theme $scripts/sway_theme.sh
+set $looks_menu $scripts/looks_menu.sh
+set $toggle_system_theme $scripts/system_theme.sh
+set $system_menu $scripts/system_menu.sh
+set $power_menu $scripts/power_menu.sh
+set $night_light $scripts/night_light.sh
+set $notification_history $scripts/notification_history.sh

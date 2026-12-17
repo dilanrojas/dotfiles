@@ -41,3 +41,8 @@ alias umount "udisksctl unmount -b"
 
 # Prompt
 starship init fish | source
+
+# Sway session environment
+if test -f ~/.config/sway/env.fish
+    source ~/.config/sway/env.fish
+end

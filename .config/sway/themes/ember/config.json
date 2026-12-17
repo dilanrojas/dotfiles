@@ -1,0 +1,11 @@
+{
+  "label": "Ember",
+  "wallpaper": "01-ember.jpg",
+  "neovim_scheme": "ember",
+  "system_theme": "dark",
+  "icons": "Mint-Y-Sand",
+  "palette": {
+    "active": "#E2B86B",
+    "inactive": "#444341"
+  }
+}

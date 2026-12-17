@@ -1,3 +1,7 @@
+/* ---------------
+   --- Waybar ----
+   --------------- */
+
 @import url('./theme.css');
 
 * {
@@ -15,19 +19,16 @@ button {
 
 window#waybar {
   background-color: transparent;
-  transition-property: background-color;
-  transition-duration: .5s;
-  margin: 0px;
-  padding: 0px;
+  margin: 0;
+  padding: 0;
 }
 
 window#waybar>box {
   margin: 0px;
-  margin-bottom: 0;
-
-  padding: 0px 5px;
-  border: none;
+  margin-bottom: 0px;
   border-radius: 0px;
+  padding: 0px 6px;
+  border: none;
   background: @bg;
 }
 
@@ -38,105 +39,65 @@ window#waybar>box {
 #custom-menu,
 #workspaces,
 #language,
-#idle_inhibitor,
 #custom-updates,
 #window,
 #pulseaudio,
 #tray,
-#idle_inhibitor,
 #scratchpad,
 #network,
 #power-profiles-daemon,
 #battery,
 #clock,
 #custom-dnd,
-#custom-spotify,
-#custom-spotify-prev,
-#custom-spotify-toggle,
-#custom-spotify-next,
 #custom-nightlight,
-#custom-power,
-#cpu,
-#memory,
-#temperature,
-#custom-screenrecord.recording,
+#custom-screenrecord,
 #custom-power {
   margin: 0px 0px;
   padding: 0px 7px;
-  font-size: 17px;
+  font-size: 18px;
   font-family: 'JetBrainsMono Nerd Font Propo', sans-serif;
   font-weight: 500;
   border-radius: 0px;
   border: none;
-  opacity: 1;
   color: @fg;
 }
-
-#custom-separator {
-  opacity: 1;
-  font-size: .7rem;
-  margin: 0px;
-  padding: 0px 2px;
-  color: @fg;
-  opacity: 0.25;
-}
-
 
 #tray {
   font-family: 'Adwaita Sans';
 }
 
-#custom-screenrecord.recording {
-  opacity: .6;
+#language,
+#workspaces,
+#clock {
+  font-size: 17px;
+}
+
+#custom-separator {
+  font-size: .9rem;
+  margin: 0px;
+  padding: 0px 2px;
+  color: @bg;
 }
 
 #custom-updates {
-  padding-right: 0;
-  margin-right: 0;
+  font-size: 17px;
 }
 
-#custom-spotify.paused {
-  opacity: .5;
-  color: @accent;
+#tray {
+  font-weight: 400;
+  font-size: 14px;
 }
 
-#custom-spotify {
-  padding-right: 4px;
+#custom-menu {
+  padding-left: 15px;
 }
 
-#custom-spotify-prev,
-#custom-spotify-toggle,
-#custom-spotify-next {
-  padding: 0px 6px;
-  font-size: 21px;
-  opacity: .9;
+#custom-nightlight {
+  font-size: 17px;
 }
 
-#custom-spotify-prev:hover,
-#custom-spotify-toggle:hover,
-#custom-spotify-next:hover {
-  opacity: 1;
-  color: @accent;
-}
-
-#custom-spotify-next {
-  margin-right: 4px;
-}
-
-/* Nothing playing (or Spotify closed): collapse the widgets entirely */
-#custom-spotify.idle,
-#custom-spotify-prev.idle,
-#custom-spotify-toggle.idle,
-#custom-spotify-next.idle {
-  padding: 0px;
-  margin: 0px;
-  font-size: 0px;
-}
-
-#window {
-  margin-left: 4px;
-  margin-right: 20px;
-  color: @fg;
+#custom-menu-trigger {
+  font-size: 14px;
 }
 
 /* Workspaces styling */
@@ -147,38 +108,35 @@ window#waybar>box {
 
 #workspaces button {
   padding: 0px 0px;
-  min-width: 28px;
+  margin: 0px;
+  min-width: 30px;
+  font-weight: 600;
   border: none;
   color: inherit;
   box-shadow: none;
-  opacity: 1;
-  transition: none;
-  border-radius: 0px;
 }
-
 
 #workspaces button.urgent {
   color: @red;
 }
 
 #workspaces button.empty {
-  opacity: .5;
+  opacity: .5
 }
 
-#workspaces button.active {
+#workspaces button.visible {
   opacity: 1;
-  color: @fg;
 }
 
-#workspaces button:hover:not(.active) {
+#workspaces button:hover:not(.visible) {
   opacity: 1
 }
 
 tooltip {
   border-radius: 0px;
-  border: 2px solid @fg;
+  border: 1px solid #404040;
   font-family: inherit;
-  background: @bg;
+  background: black;
   padding: 2px;
 }
 
@@ -192,6 +150,6 @@ tooltip {
   color: @yellow;
 }
 
-#battery.critical:not(.charging) {
+#battery.critical:not(.charing) {
   color: @red;
 }
