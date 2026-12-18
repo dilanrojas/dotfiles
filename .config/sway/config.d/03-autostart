@@ -9,6 +9,7 @@ exec swayosd-server
 exec dunst
 exec wl-paste --type text --watch cliphist store
 exec wl-paste --type image --watch cliphist store
+exec xhost +SI:localuser:root
 
 exec $scripts/power-monitor.sh
 exec $scripts/night_light.sh start

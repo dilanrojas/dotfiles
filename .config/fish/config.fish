@@ -13,7 +13,7 @@ alias n nvim
 alias cputemp "sensors | grep Core"
 alias rich "rich --pager --theme one-dark --padding 3,10,3,10"
 
-alias update "sudo pacman -Syu && yay -Syu && sudo pacman -Rns $(pacman -Qdtq)"
+alias update "sudo pacman -Syu && yay -Syu"
 alias i "sudo pacman -S --noconfirm"
 alias s "pacman -Ss"
 alias r "sudo pacman -Rns"
@@ -38,6 +38,9 @@ alias sstatusu "systemctl --user status"
 
 alias mount "udisksctl mount -b"
 alias umount "udisksctl unmount -b"
+
+# PATH
+fish_add_path ~/.local/bin/
 
 # Prompt
 starship init fish | source
