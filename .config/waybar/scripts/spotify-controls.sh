@@ -10,8 +10,8 @@ emit() {
   local status="$1" icon=""
   case "$status/$BUTTON" in
   Playing/prev | Paused/prev) icon="󰒮" ;;
-  Playing/toggle) icon="󰐊" ;;
-  Paused/toggle) icon="󰏤" ;;
+  Playing/toggle) icon="󰏤" ;;
+  Paused/toggle) icon="󰐊" ;;
   Playing/next | Paused/next) icon="󰒭" ;;
   esac
 

@@ -3,7 +3,7 @@
 # -------------
 
 # Wallpaper
-output * bg /home/jwd/.config/sway/themes/tokyonight/wallpapers/05-tokyonight.jpg fill
+output * bg /home/jwd/.config/sway/themes/solarized-osaka/wallpapers/10-solarized-osaka.jpg fill
 
 # Borders
 default_border pixel 2
@@ -25,8 +25,8 @@ set $color_fg_primary        #ffffff
 set $color_fg_secondary      #cccccc
 set $color_fg_muted          #aaaaaa
 
-set $color_accent            #ad8ee6
-set $color_inactive          #42434e
+set $color_accent            #2aa198
+set $color_inactive          #283c42
 set $color_urgent            #3b2626
 
 set $active_border           $color_accent

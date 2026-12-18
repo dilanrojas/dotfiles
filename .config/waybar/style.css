@@ -51,7 +51,11 @@ window#waybar>box {
 #custom-dnd,
 #custom-nightlight,
 #custom-screenrecord,
-#custom-power {
+#custom-power,
+#custom-spotify,
+#custom-spotify-prev,
+#custom-spotify-toggle,
+#custom-spotify-next {
   margin: 0px 0px;
   padding: 0px 7px;
   font-size: 18px;
@@ -66,9 +70,14 @@ window#waybar>box {
   font-family: 'Adwaita Sans';
 }
 
-#clock {
+#custom-spotify {
   font-size: 16px;
-  font-weight: 600;
+}
+
+#custom-spotify-next,
+#custom-spotify-prev,
+#custom-spotify-toggle {
+  min-width: 10px;
 }
 
 #custom-separator {
@@ -80,6 +89,17 @@ window#waybar>box {
 
 #custom-updates {
   font-size: 17px;
+}
+
+#clock {
+  font-size: 16px;
+  font-weight: 600;
+  margin-left: 20px;
+}
+
+#custom-dnd {
+  min-width: 20px;
+  font-size: 16px;
 }
 
 #tray {

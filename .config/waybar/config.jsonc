@@ -11,9 +11,12 @@
     // "sway/window"
   ],
   "modules-center": [
-    "clock"
+    "clock",
+    "custom/dnd"
   ],
   "modules-right": [
+    "group/spotify",
+    "custom/separator",
     "group/extra",
     "custom/separator",
     "group/system"
@@ -87,7 +90,7 @@
     "on-click": "swaymsg input type:keyboard xkb_switch_layout next"
   },
   "tray": {
-    "icon-size": 20,
+    "icon-size": 18,
     "spacing": 16
   },
   "clock": {
@@ -189,7 +192,7 @@
     "format": "{icon}",
     "format-icons": {
       "dnd-on": "󰂛",
-      "dnd-off": "󰂚"
+      "dnd-off": " "
     }
   },
   "custom/nightlight": {
@@ -219,28 +222,27 @@
     "exec": "~/.config/waybar/scripts/spotify-status.sh",
     "return-type": "json",
     "format": "{}",
-    "max-length": 20,
+    "max-length": 17,
     "tooltip": true
   },
   "custom/spotify-prev": {
     "exec": "~/.config/waybar/scripts/spotify-controls.sh prev",
     "return-type": "json",
-    "on-click": "playerctl --player spotify previous"
+    "on-click": "bash ~/.config/sway/scripts/osd.sh playerctl previous spotify"
   },
   "custom/spotify-toggle": {
     "exec": "~/.config/waybar/scripts/spotify-controls.sh toggle",
     "return-type": "json",
-    "on-click": "playerctl --player spotify play-pause"
+    "on-click": "bash ~/.config/sway/scripts/osd.sh playerctl play-pause spotify"
   },
   "custom/spotify-next": {
     "exec": "~/.config/waybar/scripts/spotify-controls.sh next",
     "return-type": "json",
-    "on-click": "playerctl --player spotify next"
+    "on-click": "bash ~/.config/sway/scripts/osd.sh playerctl next spotify"
   },
   "group/spotify": {
     "orientation": "horizontal",
     "modules": [
-      "custom/spotify",
       "custom/spotify-prev",
       "custom/spotify-toggle",
       "custom/spotify-next"

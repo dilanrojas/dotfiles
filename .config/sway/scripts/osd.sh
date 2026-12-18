@@ -6,20 +6,24 @@
 #   osd.sh volume      increase|decrease|toggle-mute
 #   osd.sh brightness  increase|decrease
 #   osd.sh mic         increase|decrease|toggle-mute
-#   osd.sh playerctl   play-pause|next|previous|stop
+#   osd.sh playerctl   play-pause|next|previous|stop [player]
+#
+# If a player is given to playerctl, the action and OSD are restricted to it;
+# when that player is not running, nothing happens.
 
 set -euo pipefail
 
 ACTION="${1:-}"
 VALUE="${2:-}"
+PLAYER="${3:-}"
 
 usage() {
-  echo "Usage: $(basename "$0") <volume|brightness|mic|playerctl> <value>"
+  echo "Usage: $(basename "$0") <volume|brightness|mic|playerctl> <value> [player]"
   echo
   echo "  volume      increase | decrease | toggle-mute"
   echo "  brightness  increase | decrease"
   echo "  mic         increase | decrease | toggle-mute"
-  echo "  playerctl   play-pause | next | previous | stop"
+  echo "  playerctl   play-pause | next | previous | stop [player]"
   exit 1
 }
 
@@ -67,9 +71,16 @@ mic() {
 
 playerctl_action() {
   case "$VALUE" in
-  play-pause | next | previous | stop | play | pause) osd --playerctl "$VALUE" ;;
+  play-pause | next | previous | stop | play | pause) ;;
   *) usage ;;
   esac
+
+  if [[ -n "$PLAYER" ]]; then
+    playerctl -l 2>/dev/null | grep -Fxq -- "$PLAYER" || return 0
+    osd --player "$PLAYER" --playerctl "$VALUE"
+  else
+    osd --playerctl "$VALUE"
+  fi
 }
 
 case "$ACTION" in
