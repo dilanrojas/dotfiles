@@ -28,7 +28,7 @@ while IFS= read -r file; do
   filename=$(basename "$file")
   MENU_ITEMS+="${filename}\x00icon\x1f${file}\n"
 done < <(find "$WALLPAPER_DIR" -type f \( -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.png" \) | sort -f)
-MENU_ITEMS="${MENU_ITEMS%$'\n'}"
+MENU_ITEMS="${MENU_ITEMS%\\n}"
 
 CHOICE=$(
   echo -e "$MENU_ITEMS" | rofi -dmenu -i -p "Wallpaper" -theme-str '

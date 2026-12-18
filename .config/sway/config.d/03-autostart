@@ -9,9 +9,9 @@ exec swayosd-server
 exec dunst
 exec wl-paste --type text --watch cliphist store
 exec wl-paste --type image --watch cliphist store
-exec wlsunset -s 19:00 -S 07:30 -t 4800
 
 exec $scripts/power-monitor.sh
+exec $scripts/night_light.sh start
 
 exec systemctl --user start --ignore-dependencies xdg-desktop-portal
 exec systemctl --user import-environment DISPLAY WAYLAND_DISPLAY SWAYSOCK

@@ -33,9 +33,9 @@
 
     separator_height = 5
     frame_width = 2
-    background = "#242933"
-    foreground = "#BBBDAF"
-    frame_color = "#BBBDAF"
+    background = "#1a1b26"
+    foreground = "#a9b1d6"
+    frame_color = "#a9b1d6"
 
     separator_color = frame
     sort = yes

@@ -13,7 +13,7 @@ alias n nvim
 alias cputemp "sensors | grep Core"
 alias rich "rich --pager --theme one-dark --padding 3,10,3,10"
 
-alias update "sudo pacman -Syu && yay -Syu"
+alias update "sudo pacman -Syu && yay -Syu && sudo pacman -Rns $(pacman -Qdtq)"
 alias i "sudo pacman -S --noconfirm"
 alias s "pacman -Ss"
 alias r "sudo pacman -Rns"
@@ -41,8 +41,3 @@ alias umount "udisksctl unmount -b"
 
 # Prompt
 starship init fish | source
-
-# Sway session environment
-if test -f ~/.config/sway/env.fish
-    source ~/.config/sway/env.fish
-end

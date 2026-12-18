@@ -13,7 +13,7 @@ ITEMS=(
   "  Screen Recorder::sh $SCRIPTS/screenrecord.sh"
   "  Update System::sh $SCRIPTS/update_system.sh"
   "󱩌  Night Light::sh $SCRIPTS/night_light.sh"
-  "  Sway::$SCRIPTS/sway_menu.sh"
+  "  Sway::$SCRIPTS/sway_menu.sh"
   "  Waybar::$SCRIPTS/waybar_menu.sh"
   "  Looks::$SCRIPTS/looks_menu.sh"
   "󰂚  Notification History::$SCRIPTS/notification_history.sh"

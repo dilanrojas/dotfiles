@@ -14,8 +14,6 @@
     "clock"
   ],
   "modules-right": [
-    "group/tray",
-    "custom/separator",
     "group/extra",
     "custom/separator",
     "group/system"
@@ -89,7 +87,7 @@
     "on-click": "swaymsg input type:keyboard xkb_switch_layout next"
   },
   "tray": {
-    "icon-size": 18,
+    "icon-size": 20,
     "spacing": 16
   },
   "clock": {
@@ -248,19 +246,13 @@
       "custom/spotify-next"
     ]
   },
-  "group/tray": {
-    "orientation": "horizontal",
-    "modules": [
-      "custom/screenrecord",
-      "tray"
-    ]
-  },
   "group/extra": {
     "orientation": "horizontal",
     "modules": [
+      "custom/screenrecord",
+      "tray",
       "custom/updates",
       "power-profiles-daemon",
-      "custom/dnd",
       "sway/language"
     ]
   },
