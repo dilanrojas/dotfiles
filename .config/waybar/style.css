@@ -83,7 +83,7 @@ window#waybar>box {
 #custom-separator {
   font-size: .9rem;
   margin: 0px;
-  padding: 0px 2px;
+  padding: 0px 0px;
   color: @bg;
 }
 

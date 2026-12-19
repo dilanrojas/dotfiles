@@ -44,3 +44,7 @@ fish_add_path ~/.local/bin/
 
 # Prompt
 starship init fish | source
+
+if test -f ~/.config/sway/env.fish
+    source ~/.config/sway/env.fish
+end
