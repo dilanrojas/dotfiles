@@ -4,6 +4,24 @@ set -euo pipefail
 SAVE_DIR="$HOME/Pictures/Screenshots"
 mkdir -p "$SAVE_DIR"
 
+WAYFREEZE_PID=""
+
+stop_wayfreeze() {
+  if [[ -n "$WAYFREEZE_PID" ]]; then
+    kill "$WAYFREEZE_PID" 2>/dev/null || true
+    wait "$WAYFREEZE_PID" 2>/dev/null || true
+    WAYFREEZE_PID=""
+  fi
+}
+
+trap stop_wayfreeze EXIT
+
+start_wayfreeze() {
+  wayfreeze --hide-cursor >/dev/null 2>&1 &
+  WAYFREEZE_PID=$!
+  sleep 0.1
+}
+
 notify_and_edit() {
   local filepath="$1"
   local filename
@@ -50,6 +68,8 @@ capture_screenshot() {
   filename="$(date +'%Y-%m-%d-%H%M%S').png"
   local filepath="$SAVE_DIR/$filename"
 
+  start_wayfreeze
+
   case "$mode" in
   area)
     local geom
@@ -75,6 +95,8 @@ capture_screenshot() {
     exit 1
     ;;
   esac
+
+  stop_wayfreeze
 
   [[ -f "$filepath" ]] || exit 0
   wl-copy < "$filepath" 2>/dev/null || true
