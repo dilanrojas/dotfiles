@@ -189,6 +189,8 @@ sudo pacman -S sway sway-contrib swayidle swaybg swayosd sddm hyprpicker qt6ct q
   mlocate fastfetch python-pipx gnome-keyring seahorse ksshaskpass ttf-opensans breeze \
   dunst libnotify rofi wireless-regdb playerctl papirus-icon-theme jq parted fwupd fwupd-efi \
   gnome-firmware gvfs-mtp yazi ueberzugpp loupe swappy flatpak pulsemixer gpu-screen-recorder
+
+yay -S wayfreeze
 ```
 
 **Dev Tools + AI**
