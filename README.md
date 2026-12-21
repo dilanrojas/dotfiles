@@ -188,7 +188,7 @@ sudo pacman -S sway sway-contrib swayidle swaybg swayosd sddm hyprpicker qt6ct q
   ripgrep fd fzf luarocks gcc lazygit git udiskie udisks2 libappindicator unzip unrar wget curl \
   mlocate fastfetch python-pipx gnome-keyring seahorse ksshaskpass ttf-opensans breeze \
   dunst libnotify rofi wireless-regdb playerctl papirus-icon-theme jq parted fwupd fwupd-efi \
-  gnome-firmware gvfs-mtp yazi ueberzugpp loupe swappy flatpak pulsemixer gpu-screen-recorder
+  gnome-firmware gvfs-mtp yazi ueberzugpp loupe swappy flatpak pulsemixer gpu-screen-recorder gnome-console
 
 yay -S wayfreeze
 ```
@@ -222,8 +222,8 @@ sudo pacman -S libreoffice-still libreoffice-still-es ttf-caladea ttf-carlito \
 **Fonts & basic apps**
 
 ```bash
-yay -S ttf-plemoljp-bin ttf-ibmplex-mono-nerd waybar-module-pacman-updates-git brave-bin ttf-ms-fonts \
-  downgrade lswt appimagelauncher wlctl-bin pfetch yaru-icon-theme grimblast-git --noconfirm
+yay -S waybar-module-pacman-updates-git brave-origin-bin ttf-ms-fonts \
+  downgrade lswt appimagelauncher wlctl-bin pfetch mint-y-icons-git --noconfirm
 ```
 
 ```bash
