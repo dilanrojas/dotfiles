@@ -1,8 +1,8 @@
 * {
-    accent: #941d1d;
-    blue: #268bd2;
-    bg: #00141aff;
-    bg-darker: #000a10ff;
-    fg: #9eacad;
-    error: #cb4b16;
+    accent: #9b494f;
+    blue: #7fbbb3;
+    bg: #272e33ff;
+    bg-darker: #1d2429ff;
+    fg: #d3c6aa;
+    error: #e67e80;
 }

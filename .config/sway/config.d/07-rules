@@ -15,6 +15,7 @@ for_window [app_id="org.pulseaudio.pavucontrol"] floating enable
 for_window [app_id="brave" title=".*wants to save.*"] floating enable, move position center
 for_window [app_id=".*brave.*Default.*"] floating enable, move position center
 for_window [class="steam"] floating enable
+for_window [class="com.mojang.minecraft"] floating enable
 for_window [app_id="heroic"] floating enable
 for_window [app_id="org.gnome.Loupe"] floating enable
 for_window [app_id="org.gnome.Calendar"] floating enable
